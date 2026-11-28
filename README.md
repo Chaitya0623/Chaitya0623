@@ -14,7 +14,7 @@ I’ve built and deployed **production-scale AI systems**, led AI teams at start
 
 I enjoy working on problems that combine **research depth with real-world deployment** — especially in LLM reasoning, agents, and applied ML.
 
-📌 **Actively seeking Summer / Fall 2026 internships** in AI, ML, or Data Science.
+📌 **Seeking full-time AI/ML engineering roles** starting Feb 2027.
 
 ---
 
